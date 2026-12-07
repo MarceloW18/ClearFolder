@@ -195,7 +195,12 @@ def register_protocol():
         winreg.SetValueEx(reg, '', 0, winreg.REG_SZ, 'URL:FolderCop action')
         winreg.SetValueEx(reg, 'URL Protocol', 0, winreg.REG_SZ, '')
     with winreg.CreateKey(winreg.HKEY_CURRENT_USER, base + r'\shell\open\command') as reg:
-        winreg.SetValueEx(reg, '', 0, winreg.REG_SZ, f'"{exe}" "{script}" --action "%1"')
+        command = (
+            f'"{exe}" --action "%1"'
+            if getattr(sys, 'frozen', False)
+            else f'"{exe}" "{script}" --action "%1"'
+        )
+        winreg.SetValueEx(reg, '', 0, winreg.REG_SZ, command)
 
 
 def forward_action(uri):
