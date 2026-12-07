@@ -27,3 +27,9 @@ Porque una carpeta de imagenes no necesita otro archivo ZIP.
 ## Autor
 
 MarceloW18
+
+## Descarga directa
+
+[Descargar ClearFolder v1.0.0 para Windows](https://github.com/MarceloW18/ClearFolder/releases/download/v1.0.0/ClearFolder.exe)
+
+No requiere instalar Python ni otras dependencias.
