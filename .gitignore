@@ -1,0 +1,12 @@
+*.bak
+*.log
+*.db
+*.sqlite3
+*.pyc
+*.spec
+__pycache__/
+.venv/
+.vscode/
+build/
+dist/
+config.json
